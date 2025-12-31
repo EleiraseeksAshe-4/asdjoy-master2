@@ -1,0 +1,96 @@
+"recommendations" : {
+  "range": "1-4 years",
+  "name": "Early Childhood",
+  "recommendations": [
+    {
+      "title": "Diagnosis and Early Intervention",
+      "detail": "Early and accurate diagnosis is crucial. Interventions like Applied Behavior Analysis (ABA), speech therapy, and occupational therapy can be highly beneficial.",
+      "adjustments": {
+        "Level 1": "Regular monitoring and periodic assessments.",
+        "Level 2": "Frequent monitoring and early intensive interventions.",
+        "Level 3": "Continuous monitoring and immediate, intensive interventions."
+      }
+    },
+    {
+      "title": "Parental Support and Training",
+      "detail": "Providing parents with training to manage behaviors and support development.",
+      "adjustments": {
+        "Level 1": "General guidance and occasional training sessions.",
+        "Level 2": "Regular training sessions and support groups.",
+        "Level 3": "Intensive, ongoing training and individualized support."
+      }
+    },
+    {
+      "title": "Developmental Milestones",
+      "detail": "Focus on achieving developmental milestones such as communication skills, social interaction, and motor skills.",
+      "adjustments": {
+        "Level 1": "Standard developmental check-ups and milestone tracking.",
+        "Level 2": "Frequent developmental assessments and targeted interventions.",
+        "Level 3": "Continuous developmental tracking and specialized, intensive interventions."
+      }
+    },
+    {
+      "title": "Applied Behavior Analysis (ABA)",
+      "detail": "Often used intensively to help young children develop foundational skills, reduce challenging behaviors, and promote adaptive behaviors.",
+      "adjustments": {
+        "Level 1": "Moderate ABA sessions focusing on specific skills.",
+        "Level 2": "Frequent ABA sessions addressing broader behavioral and communication needs.",
+        "Level 3": "Highly intensive ABA with multiple sessions per week targeting significant deficits."
+      }
+    },
+    {
+      "title": "Speech Therapy",
+      "detail": "Focuses on developing basic communication skills, including verbal and non-verbal communication.",
+      "adjustments": {
+        "Level 1": "Weekly speech therapy sessions.",
+        "Level 2": "Multiple speech therapy sessions per week.",
+        "Level 3": "Daily speech therapy sessions with use of augmentative and alternative communication (AAC) if needed."
+      }
+    },
+    {
+      "title": "Occupational Therapy",
+      "detail": "Aims to develop fine motor skills, sensory integration, and basic self-care skills.",
+      "adjustments": {
+        "Level 1": "Weekly occupational therapy sessions.",
+        "Level 2": "Multiple occupational therapy sessions per week.",
+        "Level 3": "Daily occupational therapy sessions focusing on significant deficits."
+      }
+    },
+    {
+      "title": "Animal-Assisted Therapy",
+      "detail": "Engaging with animals can help improve social interaction and reduce anxiety.",
+      "adjustments": {
+        "Level 1": "Periodic animal-assisted therapy sessions integrated into play.",
+        "Level 2": "Regular animal-assisted therapy sessions to aid with social and emotional regulation.",
+        "Level 3": "Frequent, structured animal-assisted therapy sessions for significant sensory and emotional support."
+      }
+    },
+    {
+      "title": "Music Therapy",
+      "detail": "Uses music to enhance communication and social skills.",
+      "adjustments": {
+        "Level 1": "Weekly group music therapy sessions.",
+        "Level 2": "Multiple music therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized music therapy sessions focusing on communication and sensory needs."
+      }
+    },
+    {
+      "title": "Physical Activities",
+      "detail": "Physical activities such as yoga can help with motor skills, coordination, and relaxation.",
+      "adjustments": {
+        "Level 1": "Participation in weekly physical activities like yoga.",
+        "Level 2": "Regular physical activities with moderate support, multiple times per week.",
+        "Level 3": "Daily, highly structured physical activities with significant support."
+      }
+    },
+    {
+      "title": "Scripted Activities",
+      "detail": "Regular morning and evening routines are important to create structure that can be learned to achieve better outcomes. Examples include structured playtime to work on communication and social skills, therapy sessions focusing on speech and motor skills, sensory integration activities, fine motor skills exercises, and simple yoga sessions designed for young children.",
+      "adjustments": {
+        "Level 1": "Simple routines with visual supports to enhance predictability and independence.",
+        "Level 2": "More detailed routines with moderate visual and verbal supports to ensure consistency and reduce anxiety.",
+        "Level 3": "Highly structured routines with extensive visual supports, clear instructions, and significant caregiver involvement to manage transitions and reduce distress."
+      }
+    }
+  ]
+}

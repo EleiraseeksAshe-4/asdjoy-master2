@@ -1,0 +1,105 @@
+"recommendations": {
+  "range": "25+ years",
+  "name": "Adulthood",
+  "recommendations": [
+    {
+      "title": "Ongoing Support",
+      "detail": "Continuous support for independent living, employment, and social engagement.",
+      "adjustments": {
+        "Level 1": "Periodic check-ins and general guidance for independent living.",
+        "Level 2": "Regular support sessions with moderate intensity.",
+        "Level 3": "Daily, intensive support for managing independent living and employment."
+      }
+    },
+    {
+      "title": "Health and Well-being",
+      "detail": "Regular health check-ups, addressing any chronic health issues, and ensuring mental well-being.",
+      "adjustments": {
+        "Level 1": "Annual health check-ups and occasional mental health support.",
+        "Level 2": "Bi-annual health check-ups with regular mental health counseling.",
+        "Level 3": "Frequent health monitoring and continuous mental health support."
+      }
+    },
+    {
+      "title": "Advocacy and Rights",
+      "detail": "Empowering adults with ASD to advocate for their own needs and rights, ensuring access to necessary services and accommodations.",
+      "adjustments": {
+        "Level 1": "General advocacy training and occasional workshops.",
+        "Level 2": "Regular advocacy training sessions and support groups.",
+        "Level 3": "Intensive, ongoing advocacy training with individualized support."
+      }
+    },
+    {
+      "title": "Applied Behavior Analysis (ABA)",
+      "detail": "Helps with maintaining independence, managing behaviors in work or social settings, and improving quality of life.",
+      "adjustments": {
+        "Level 1": "Weekly ABA sessions focusing on specific skills.",
+        "Level 2": "Frequent ABA sessions multiple times per week.",
+        "Level 3": "Daily, intensive ABA sessions addressing significant deficits."
+      }
+    },
+    {
+      "title": "Speech Therapy",
+      "detail": "Continues to support effective communication in personal and professional settings.",
+      "adjustments": {
+        "Level 1": "Weekly speech therapy sessions.",
+        "Level 2": "Multiple speech therapy sessions per week.",
+        "Level 3": "Daily speech therapy sessions with use of augmentative and alternative communication (AAC) if needed."
+      }
+    },
+    {
+      "title": "Occupational Therapy",
+      "detail": "Focuses on sustaining independence, adapting to any changes in abilities, and promoting a healthy lifestyle.",
+      "adjustments": {
+        "Level 1": "Weekly occupational therapy sessions.",
+        "Level 2": "Multiple occupational therapy sessions per week.",
+        "Level 3": "Daily occupational therapy sessions focusing on significant deficits."
+      }
+    },
+    {
+      "title": "Animal-Assisted Therapy",
+      "detail": "Engaging with animals can reduce stress and improve social interactions.",
+      "adjustments": {
+        "Level 1": "Periodic animal-assisted therapy sessions integrated into activities.",
+        "Level 2": "Regular animal-assisted therapy sessions to aid with social and emotional regulation.",
+        "Level 3": "Frequent, structured animal-assisted therapy sessions for significant sensory and emotional support."
+      }
+    },
+    {
+      "title": "Music Therapy",
+      "detail": "Uses music to enhance emotional well-being and social skills.",
+      "adjustments": {
+        "Level 1": "Weekly group music therapy sessions.",
+        "Level 2": "Multiple music therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized music therapy sessions focusing on communication and sensory needs."
+      }
+    },
+    {
+      "title": "Art Therapy",
+      "detail": "Encourages self-expression and emotional exploration through creative processes.",
+      "adjustments": {
+        "Level 1": "Weekly art therapy sessions.",
+        "Level 2": "Multiple art therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized art therapy sessions focusing on emotional expression and social skills."
+      }
+    },
+    {
+      "title": "Physical Activities",
+      "detail": "Activities like yoga and fitness routines can help maintain physical health and reduce stress.",
+      "adjustments": {
+        "Level 1": "Weekly physical activities like yoga and fitness routines.",
+        "Level 2": "Regular physical activities with moderate support, multiple times per week.",
+        "Level 3": "Daily, highly structured physical activities with significant support."
+      }
+    },
+    {
+      "title": "Scripted Activities",
+      "detail": "Regular morning and evening routines are important to create structure that can be learned to achieve better outcomes. Examples include sessions with a support coach, group meetings and peer support, health check-ups and wellness activities, mental health support groups, advocacy training sessions, workshops on rights and services, ABA sessions focused on independent living, behavior management through ABA, professional communication exercises, social communication skill-building, occupational therapy for daily living skills, activities promoting a healthy lifestyle, sessions with therapy animals, animal-assisted therapy activities, music therapy groups, individual music therapy sessions, art therapy sessions, creative arts workshops, yoga classes, and fitness routines.",
+      "adjustments": {
+        "Level 1": "Simple routines with visual supports to enhance predictability and independence.",
+        "Level 2": "More detailed routines with moderate visual and verbal supports to ensure consistency and reduce anxiety.",
+        "Level 3": "Highly structured routines with extensive visual supports, clear instructions, and significant caregiver involvement to manage transitions and reduce distress."
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+"recommendations": {
+  "range": "12-18 years",
+  "name": "Adolescence",
+  "recommendations": [
+    {
+      "title": "Transition Planning",
+      "detail": "Preparing for adulthood, including vocational training and higher education opportunities.",
+      "adjustments": {
+        "Level 1": "General transition planning with occasional support and guidance.",
+        "Level 2": "Frequent transition planning sessions with individualized support.",
+        "Level 3": "Intensive, continuous transition planning with significant individualized support."
+      }
+    },
+    {
+      "title": "Independence Skills",
+      "detail": "Teaching life skills, such as self-care, time management, and money management.",
+      "adjustments": {
+        "Level 1": "Weekly sessions focusing on independence skills.",
+        "Level 2": "Multiple sessions per week with moderate support.",
+        "Level 3": "Daily sessions with significant support to develop independence skills."
+      }
+    },
+    {
+      "title": "Mental Health Support",
+      "detail": "Addressing any co-occurring mental health issues such as anxiety or depression. Social skills training continues to be important.",
+      "adjustments": {
+        "Level 1": "Periodic counseling sessions and social skills groups.",
+        "Level 2": "Regular counseling and social skills training multiple times per week.",
+        "Level 3": "Frequent, intensive counseling and social skills training with individualized support."
+      }
+    },
+    {
+      "title": "Applied Behavior Analysis (ABA)",
+      "detail": "Utilized to develop social skills, coping strategies, and prepare for transitions to adulthood. Focus on reducing behaviors that may interfere with learning and socialization.",
+      "adjustments": {
+        "Level 1": "Weekly ABA sessions focusing on specific skills.",
+        "Level 2": "Frequent ABA sessions multiple times per week.",
+        "Level 3": "Daily, intensive ABA sessions addressing significant deficits."
+      }
+    },
+    {
+      "title": "Speech Therapy",
+      "detail": "Targets advanced communication skills, social interactions, and preparing for adult communication needs.",
+      "adjustments": {
+        "Level 1": "Weekly speech therapy sessions.",
+        "Level 2": "Multiple speech therapy sessions per week.",
+        "Level 3": "Daily speech therapy sessions with use of augmentative and alternative communication (AAC) if needed."
+      }
+    },
+    {
+      "title": "Occupational Therapy",
+      "detail": "Focuses on life skills, vocational skills, and managing sensory issues in more complex environments.",
+      "adjustments": {
+        "Level 1": "Weekly occupational therapy sessions.",
+        "Level 2": "Multiple occupational therapy sessions per week.",
+        "Level 3": "Daily occupational therapy sessions focusing on significant deficits."
+      }
+    },
+    {
+      "title": "Animal-Assisted Therapy",
+      "detail": "Interacting with animals can improve emotional regulation and social skills.",
+      "adjustments": {
+        "Level 1": "Periodic animal-assisted therapy sessions integrated into activities.",
+        "Level 2": "Regular animal-assisted therapy sessions to aid with social and emotional regulation.",
+        "Level 3": "Frequent, structured animal-assisted therapy sessions for significant sensory and emotional support."
+      }
+    },
+    {
+      "title": "Music Therapy",
+      "detail": "Uses music to enhance social skills and emotional expression.",
+      "adjustments": {
+        "Level 1": "Weekly group music therapy sessions.",
+        "Level 2": "Multiple music therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized music therapy sessions focusing on communication and sensory needs."
+      }
+    },
+    {
+      "title": "Art Therapy",
+      "detail": "Encourages self-expression and emotional exploration through art.",
+      "adjustments": {
+        "Level 1": "Weekly art therapy sessions.",
+        "Level 2": "Multiple art therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized art therapy sessions focusing on emotional expression and social skills."
+      }
+    },
+    {
+      "title": "Physical Activities",
+      "detail": "Activities like yoga and sports can help improve physical fitness, coordination, and stress management.",
+      "adjustments": {
+        "Level 1": "Weekly physical activities like yoga and sports.",
+        "Level 2": "Regular physical activities with moderate support, multiple times per week.",
+        "Level 3": "Daily, highly structured physical activities with significant support."
+      }
+    },
+    {
+      "title": "Scripted Activities",
+      "detail": "Regular morning and evening routines are important to create structure that can be learned to achieve better outcomes. Examples include career exploration and planning sessions, workshops on higher education options, lessons on personal finance and budgeting, time management and self-care workshops, counseling sessions for anxiety and depression, social skills groups and peer support meetings, animal-assisted therapy sessions, equine therapy activities, music therapy groups, individual music therapy sessions, art therapy sessions, creative arts workshops, yoga classes for teens, sports activities and fitness training.",
+      "adjustments": {
+        "Level 1": "Simple routines with visual supports to enhance predictability and independence.",
+        "Level 2": "More detailed routines with moderate visual and verbal supports to ensure consistency and reduce anxiety.",
+        "Level 3": "Highly structured routines with extensive visual supports, clear instructions, and significant caregiver involvement to manage transitions and reduce distress."
+      }
+    }
+  ]
+}

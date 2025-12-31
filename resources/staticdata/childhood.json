@@ -1,0 +1,105 @@
+"recommendations": {
+  "range": "5-8 years",
+  "name": "Childhood",
+  "recommendations": [
+    {
+      "title": "Educational Support",
+      "detail": "Tailored educational plans (IEPs) and inclusive classroom settings. Special education services as needed.",
+      "adjustments": {
+        "Level 1": "General classroom support with occasional special education services.",
+        "Level 2": "Regular special education services and individualized support.",
+        "Level 3": "Highly individualized educational plans with intensive support and specialized classroom settings."
+      }
+    },
+    {
+      "title": "Social Skills Training",
+      "detail": "Programs to improve social interactions, understanding social cues, and building friendships.",
+      "adjustments": {
+        "Level 1": "Weekly group social skills training sessions.",
+        "Level 2": "Multiple group and individual social skills training sessions per week.",
+        "Level 3": "Daily, intensive social skills training with one-on-one support."
+      }
+    },
+    {
+      "title": "Therapeutic Interventions",
+      "detail": "Continued speech and occupational therapy, behavioral interventions, and possibly physical therapy.",
+      "adjustments": {
+        "Level 1": "Weekly speech and occupational therapy sessions.",
+        "Level 2": "Multiple speech and occupational therapy sessions per week with periodic behavioral interventions.",
+        "Level 3": "Daily speech, occupational, and behavioral therapy sessions."
+      }
+    },
+    {
+      "title": "Applied Behavior Analysis (ABA)",
+      "detail": "Continued use to address more complex social and behavioral skills, support learning in school settings, and promote independence.",
+      "adjustments": {
+        "Level 1": "Weekly ABA sessions focusing on specific skills.",
+        "Level 2": "Frequent ABA sessions multiple times per week.",
+        "Level 3": "Daily, intensive ABA sessions addressing significant deficits."
+      }
+    },
+    {
+      "title": "Speech Therapy",
+      "detail": "Focus shifts to more advanced language skills, social communication, and pragmatic language.",
+      "adjustments": {
+        "Level 1": "Weekly speech therapy sessions.",
+        "Level 2": "Multiple speech therapy sessions per week.",
+        "Level 3": "Daily speech therapy sessions with the use of augmentative and alternative communication (AAC) if needed."
+      }
+    },
+    {
+      "title": "Occupational Therapy",
+      "detail": "Emphasizes school-related skills, fine motor skills, sensory processing, and self-care tasks.",
+      "adjustments": {
+        "Level 1": "Weekly occupational therapy sessions.",
+        "Level 2": "Multiple occupational therapy sessions per week.",
+        "Level 3": "Daily occupational therapy sessions focusing on significant deficits."
+      }
+    },
+    {
+      "title": "Animal-Assisted Therapy",
+      "detail": "Engagement with animals can enhance social skills and emotional regulation.",
+      "adjustments": {
+        "Level 1": "Periodic animal-assisted therapy sessions integrated into activities.",
+        "Level 2": "Regular animal-assisted therapy sessions to aid with social and emotional regulation.",
+        "Level 3": "Frequent, structured animal-assisted therapy sessions for significant sensory and emotional support."
+      }
+    },
+    {
+      "title": "Music Therapy",
+      "detail": "Uses music to improve communication and social skills.",
+      "adjustments": {
+        "Level 1": "Weekly group music therapy sessions.",
+        "Level 2": "Multiple music therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized music therapy sessions focusing on communication and sensory needs."
+      }
+    },
+    {
+      "title": "Art Therapy",
+      "detail": "Uses creative processes to help express emotions and improve social skills.",
+      "adjustments": {
+        "Level 1": "Weekly art therapy sessions.",
+        "Level 2": "Multiple art therapy sessions per week, both individual and group.",
+        "Level 3": "Daily individualized art therapy sessions focusing on emotional expression and social skills."
+      }
+    },
+    {
+      "title": "Physical Activities",
+      "detail": "Activities like yoga and sports can improve physical fitness and coordination.",
+      "adjustments": {
+        "Level 1": "Weekly physical activities like yoga and sports.",
+        "Level 2": "Regular physical activities with moderate support, multiple times per week.",
+        "Level 3": "Daily, highly structured physical activities with significant support."
+      }
+    },
+    {
+      "title": "Scripted Activities",
+      "detail": "Regular morning and evening routines are important to create structure that can be learned to achieve better outcomes. Examples include classroom learning with tailored support, individualized tutoring sessions, group activities to practice social skills, social skills workshops and playgroups, animal therapy sessions with horses or dogs, interactive animal play, group music therapy sessions, individual music therapy activities, art therapy sessions to explore feelings, group art activities, and yoga classes for children.",
+      "adjustments": {
+        "Level 1": "Simple routines with visual supports to enhance predictability and independence.",
+        "Level 2": "More detailed routines with moderate visual and verbal supports to ensure consistency and reduce anxiety.",
+        "Level 3": "Highly structured routines with extensive visual supports, clear instructions, and significant caregiver involvement to manage transitions and reduce distress."
+      }
+    }
+  ]
+}

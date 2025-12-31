@@ -1,0 +1,96 @@
+Ekoe
+gars = {
+        'level':3
+        'composite_score': 115,
+        'composite_percent': 84,
+        'composite_rating': "Very Likely",
+        'behaviour_percent': 50,
+        'behaviour_score': 10,
+        'sinter_percent': 63,
+        'sinter_score': 11,
+        'scomms_percent': 63,
+        'scomms_score': 11,
+        'emot_percent': 91,
+        'emot_score': 14,
+        'cog_percent': 63,
+        'cog_score': 11,
+        'mal_percent': 84,
+        'mal_score': 13
+    }
+    
+Renn
+   gars = {
+        'level':2
+        'composite_score': 99,
+        'composite_percent': 47,
+        'composite_rating': "Very Likely",
+        'behaviour_percent': 75,
+        'behaviour_score': 12,
+        'sinter_percent': 75,
+        'sinter_score': 12,
+        'scomms_percent': 16,
+        'scomms_score': 7,
+        'emot_percent': 91,
+        'emot_score': 14,
+        'cog_percent': 3,
+        'cog_score': 5,
+        'mal_percent': 37,
+        'mal_score': 9
+    }
+JayBro
+   gars = {
+        'level':1
+        'composite_score': 1,
+        'composite_percent': 65,
+        'composite_rating': "Probable",
+        'behaviour_percent': 63,
+        'behaviour_score': 11,
+        'sinter_percent': 9,
+        'sinter_score': 6,
+        'scomms_percent': <1,
+        'scomms_score': 2,
+        'emot_percent': 16,
+        'emot_score': 7,
+        'cog_percent': 3,
+        'cog_score': 5,
+        'mal_percent': 3,
+        'mal_score': 5
+    }
+Paxtyn
+   gars = {
+        'level':2
+        'composite_score': 81,
+        'composite_percent': 10,
+        'composite_rating': "Very Likely",
+        'behaviour_percent': 9,
+        'behaviour_score': 6,
+        'sinter_percent': 84,
+        'sinter_score': 13,
+        'scomms_percent': 25,
+        'scomms_score': 8,
+        'emot_percent': 9,
+        'emot_score': 6,
+        'cog_percent': 37,
+        'cog_score': 9,
+        'mal_percent': 3,
+        'mal_score': 5
+    }
+JaxPer
+   gars = {
+        'level':2
+        'composite_score': 96,
+        'composite_percent': 39,
+        'composite_rating': "Very Likely",
+        'behaviour_percent': 25,
+        'behaviour_score': 8,
+        'sinter_percent': 25,
+        'sinter_score': 8,
+        'scomms_percent': 75,
+        'scomms_score': 12,
+        'emot_percent': 91,
+        'emot_score': 14,
+        'cog_percent': 9,
+        'cog_score': 6,
+        'mal_percent': 37,
+        'mal_score': 9
+    }

@@ -1,0 +1,250 @@
+recommendations :
+[
+  {
+    "range": "1-4 years",
+    "name": "Early Childhood",
+    "recommendations": [
+      {
+        "title": "Diagnosis and Early Intervention",
+        "detail": "Early and accurate diagnosis is crucial. Interventions like Applied Behavior Analysis (ABA), speech therapy, and occupational therapy can be highly beneficial."
+      },
+      {
+        "title": "Parental Support and Training",
+        "detail": "Providing parents with training to manage behaviors and support development."
+      },
+      {
+        "title": "Developmental Milestones",
+        "detail": "Focus on achieving developmental milestones such as communication skills, social interaction, and motor skills."
+      },
+      {
+        "title": "Applied Behavior Analysis (ABA)",
+        "detail": "Often used intensively to help young children develop foundational skills, reduce challenging behaviors, and promote adaptive behaviors."
+      },
+      {
+        "title": "Speech Therapy",
+        "detail": "Focuses on developing basic communication skills, including verbal and non-verbal communication."
+      },
+      {
+        "title": "Occupational Therapy",
+        "detail": "Aims to develop fine motor skills, sensory integration, and basic self-care skills."
+      },
+      {
+        "title": "Animal-Assisted Therapy",
+        "detail": "Engaging with animals can help improve social interaction and reduce anxiety."
+      },
+      {
+        "title": "Music Therapy",
+        "detail": "Uses music to enhance communication and social skills."
+      },
+      {
+        "title": "Physical Activities",
+        "detail": "Physical activities such as yoga can help with motor skills, coordination, and relaxation."
+      },
+      {
+        "title": "Scripted Activities",
+        "detail": "Structured playtime to work on communication and social skills, therapy sessions focusing on speech and motor skills, sensory integration activities, fine motor skills exercises, and simple yoga sessions designed for young children."
+      }
+    ]
+  },
+  {
+    "range": "5-11 years",
+    "name": "Childhood",
+    "recommendations": [
+      {
+        "title": "Educational Support",
+        "detail": "Tailored educational plans (IEPs) and inclusive classroom settings. Special education services as needed."
+      },
+      {
+        "title": "Social Skills Training",
+        "detail": "Programs to improve social interactions, understanding social cues, and building friendships."
+      },
+      {
+        "title": "Therapeutic Interventions",
+        "detail": "Continued speech and occupational therapy, behavioral interventions, and possibly physical therapy."
+      },
+      {
+        "title": "Applied Behavior Analysis (ABA)",
+        "detail": "Continued use to address more complex social and behavioral skills, support learning in school settings, and promote independence."
+      },
+      {
+        "title": "Speech Therapy",
+        "detail": "Focus shifts to more advanced language skills, social communication, and pragmatic language."
+      },
+      {
+        "title": "Occupational Therapy",
+        "detail": "Emphasizes school-related skills, fine motor skills, sensory processing, and self-care tasks."
+      },
+      {
+        "title": "Animal-Assisted Therapy",
+        "detail": "Engagement with animals can enhance social skills and emotional regulation."
+      },
+      {
+        "title": "Music Therapy",
+        "detail": "Uses music to improve communication and social skills."
+      },
+      {
+        "title": "Art Therapy",
+        "detail": "Uses creative processes to help express emotions and improve social skills."
+      },
+      {
+        "title": "Physical Activities",
+        "detail": "Activities like yoga and sports can improve physical fitness and coordination."
+      },
+      {
+        "title": "Scripted Activities",
+        "detail": "Classroom learning with tailored support, individualized tutoring sessions, group activities to practice social skills, social skills workshops and playgroups, animal therapy sessions with horses or dogs, interactive animal play, group music therapy sessions, individual music therapy activities, art therapy sessions to explore feelings, group art activities, and yoga classes for children."
+      }
+    ]
+  },
+  {
+    "range": "12-18 years",
+    "name": "Adolescence",
+    "recommendations": [
+      {
+        "title": "Transition Planning",
+        "detail": "Preparing for adulthood, including vocational training and higher education opportunities."
+      },
+      {
+        "title": "Independence Skills",
+        "detail": "Teaching life skills, such as self-care, time management, and money management."
+      },
+      {
+        "title": "Mental Health Support",
+        "detail": "Addressing any co-occurring mental health issues such as anxiety or depression. Social skills training continues to be important."
+      },
+      {
+        "title": "Applied Behavior Analysis (ABA)",
+        "detail": "Utilized to develop social skills, coping strategies, and prepare for transitions to adulthood. Focus on reducing behaviors that may interfere with learning and socialization."
+      },
+      {
+        "title": "Speech Therapy",
+        "detail": "Targets advanced communication skills, social interactions, and preparing for adult communication needs."
+      },
+      {
+        "title": "Occupational Therapy",
+        "detail": "Focuses on life skills, vocational skills, and managing sensory issues in more complex environments."
+      },
+      {
+        "title": "Animal-Assisted Therapy",
+        "detail": "Interacting with animals can improve emotional regulation and social skills."
+      },
+      {
+        "title": "Music Therapy",
+        "detail": "Uses music to enhance social skills and emotional expression."
+      },
+      {
+        "title": "Art Therapy",
+        "detail": "Encourages self-expression and emotional exploration through art."
+      },
+      {
+        "title": "Physical Activities",
+        "detail": "Activities like yoga and sports can help improve physical fitness, coordination, and stress management."
+      },
+      {
+        "title": "Scripted Activities",
+        "detail": "Career exploration and planning sessions, workshops on higher education options, lessons on personal finance and budgeting, time management and self-care workshops, counseling sessions for anxiety and depression, social skills groups and peer support meetings, animal-assisted therapy sessions, equine therapy activities, music therapy groups, individual music therapy sessions, art therapy sessions, creative arts workshops, yoga classes for teens, sports activities and fitness training."
+      }
+    ]
+  },
+  {
+    "range": "19-24 years",
+    "name": "Young Adulthood",
+    "recommendations": [
+      {
+        "title": "Higher Education and Employment",
+        "detail": "Support for higher education or vocational training, job coaching, and career planning."
+      },
+      {
+        "title": "Independent Living Skills",
+        "detail": "Continued focus on skills for independent living, such as cooking, cleaning, and personal finance."
+      },
+      {
+        "title": "Social and Recreational Opportunities",
+        "detail": "Encouraging participation in social and recreational activities to build a sense of community and belonging."
+      },
+      {
+        "title": "Applied Behavior Analysis (ABA)",
+        "detail": "Supports transition to higher education or employment, social skills for adult environments, and managing behaviors in more independent settings."
+      },
+      {
+        "title": "Speech Therapy",
+        "detail": "Aids in workplace communication, higher education needs, and maintaining social relationships."
+      },
+      {
+        "title": "Occupational Therapy",
+        "detail": "Concentrates on independent living skills, job-related skills, and community integration."
+      },
+      {
+        "title": "Animal-Assisted Therapy",
+        "detail": "Interacting with animals can reduce stress and improve social skills."
+      },
+      {
+        "title": "Music Therapy",
+        "detail": "Uses music to enhance emotional expression and social interaction."
+      },
+      {
+        "title": "Art Therapy",
+        "detail": "Promotes self-expression and emotional processing through art."
+      },
+      {
+        "title": "Physical Activities",
+        "detail": "Activities like yoga and sports can help improve physical fitness, coordination, and stress management."
+      },
+      {
+        "title": "Scripted Activities",
+        "detail": "Career counseling and job coaching, workshops on resume building and job applications, cooking and cleaning skills classes, personal finance management sessions, community group activities, recreational outings and social events, ABA sessions focused on workplace behaviors, social skills development through ABA, workplace communication exercises, social relationship building, job-related occupational therapy activities, community integration skills training, sessions with therapy animals, volunteering at animal shelters, music therapy sessions, group music activities, art therapy sessions, creative art projects, yoga classes, and sports activities."
+      }
+    ]
+  },
+  {
+    "range": "25+ years",
+    "name": "Adulthood",
+    "recommendations": [
+      {
+        "title": "Ongoing Support",
+        "detail": "Continuous support for independent living, employment, and social engagement."
+      },
+      {
+        "title": "Health and Well-being",
+        "detail": "Regular health check-ups, addressing any chronic health issues, and ensuring mental well-being."
+      },
+      {
+        "title": "Advocacy and Rights",
+        "detail": "Empowering adults with ASD to advocate for their own needs and rights, ensuring access to necessary services and accommodations."
+      },
+      {
+        "title": "Applied Behavior Analysis (ABA)",
+        "detail": "Helps with maintaining independence, managing behaviors in work or social settings, and improving quality of life."
+      },
+      {
+        "title": "Speech Therapy",
+        "detail": "Continues to support effective communication in personal and professional settings."
+      },
+      {
+        "title": "Occupational Therapy",
+        "detail": "Focuses on sustaining independence, adapting to any changes in abilities, and promoting a healthy lifestyle."
+      },
+      {
+        "title": "Animal-Assisted Therapy",
+        "detail": "Engaging with animals can reduce stress and improve social interactions."
+      },
+      {
+        "title": "Music Therapy",
+        "detail": "Uses music to enhance emotional well-being and social skills."
+      },
+      {
+        "title": "Art Therapy",
+        "detail": "Encourages self-expression and emotional exploration through creative processes."
+      },
+      {
+        "title": "Physical Activities",
+        "detail": "Activities like yoga and fitness routines can help maintain physical health and reduce stress."
+      },
+      {
+        "title": "Scripted Activities",
+        "detail": "Sessions with a support coach, group meetings and peer support, health check-ups and wellness activities, mental health support groups, advocacy training sessions, workshops on rights and services, ABA sessions focused on independent living, behavior management through ABA, professional communication exercises, social communication skill-building, occupational therapy for daily living skills, activities promoting a healthy lifestyle, sessions with therapy animals, animal-assisted therapy activities, music therapy groups, individual music therapy sessions, art therapy sessions, creative arts workshops, yoga classes, and fitness routines."
+      }
+    ]
+  }
+]
+}
